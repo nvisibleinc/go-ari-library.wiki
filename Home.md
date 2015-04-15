@@ -1,0 +1,1 @@
+This wiki will document how to use the go-ari-library from the viewpoint of the go-ari-proxy, and of a go-ari-client. There will also be some general information such as message formats that you could use independent of the project if you were building your own proxies or clients, and wanted to be compatible with the interface.
